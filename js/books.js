@@ -59,7 +59,7 @@ window.MING_BOOKS = [
     "buy": {
       "gumroad": "https://addictor68.gumroad.com/l/esuum",
       "payhip": "https://payhip.com/b/ePFGj",
-      "books2read": "",
+      "books2read": "https://books2read.com/u/zpDQWE",
       "googlePlay": ""
     },
     "license": "Personal reading license. You may read the ebook on your own devices and print pages for your personal use. Please do not resell, share, or redistribute the ebook files.",
