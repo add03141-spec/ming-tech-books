@@ -63,18 +63,28 @@
     if (b.wordCount) items.push(b.wordCountLabel ? e(b.wordCountLabel) : Number(b.wordCount).toLocaleString("en-US") + " words");
     return '<ul class="facts">' + items.map(function (i) { return "<li>" + i + "</li>"; }).join("") + "</ul>";
   }
+  // Series labels live in the renderer so existing book data stays unchanged.
+  var seriesBySlug = {
+    "the-first-time-homeowners-calm-maintenance-system": ["Calm Home Series", 1],
+    "the-homeowners-calm-energy-saving-system": ["Calm Home Series", 2]
+  };
+  function seriesHtml(b) {
+    var s = b.series ? [b.series, b.seriesNumber] : seriesBySlug[b.slug];
+    return s ? '<p class="series-label">' + e(s[0] + (s[1] ? " · Book " + s[1] : "")) + '</p>' : "";
+  }
   function priceClass(b) { return pending(b) ? " price-pending" : ""; }
 
   function renderHome() {
     var catalog = document.getElementById("catalog");
     if (!catalog) return;
     catalog.classList.toggle("catalog-single", books.length === 1);
+    catalog.classList.toggle("catalog-pair", books.length === 2);
     catalog.innerHTML = books.length ? books.map(function (b) {
       var url = "books/" + e(b.slug) + "/";
       return '<article class="book-card" data-card="' + e(b.slug) + '">' +
         '<a class="card-art" href="' + url + '" tabindex="-1" aria-hidden="true">' +
         img(b.cover,"cover",false,"(min-width: 900px) 300px, 65vw",true) + '</a>' +
-        '<div class="card-body"><p class="card-author">By ' + e(b.author || "Ming Tech") + '</p>' +
+        '<div class="card-body">' + seriesHtml(b) + '<p class="card-author">By ' + e(b.author || "Ming Tech") + '</p>' +
         '<h3><a href="' + url + '">' + e(b.title) + '</a></h3>' +
         '<p class="card-subtitle">' + e(b.subtitle) + '</p><p class="card-blurb">' + e(b.blurb) + '</p>' +
         facts(b) + '<div class="card-bottom"><p class="price' + priceClass(b) + '">' + e(price(b)) + '</p>' +
@@ -116,7 +126,7 @@
       '<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../#books">Books</a></li><li aria-current="page">' + e(b.title) + '</li></ol></nav>' +
       '<div class="detail-hero"><div class="detail-cover">' + img(b.cover,"cover",true,"(min-width: 900px) 440px, 270px") + '</div>' +
       '<div class="detail-heading">' + (b.placeholder ? '<p class="draft-note">Placeholder content: this book is still being prepared.</p>' : "") +
-      '<h1>' + e(b.title) + '</h1><p class="detail-subtitle">' + e(b.subtitle) + '</p><p class="byline">By ' + e(b.author || "Ming Tech") + '</p></div>' +
+      '<h1>' + e(b.title) + '</h1><p class="detail-subtitle">' + e(b.subtitle) + '</p><p class="byline">By ' + e(b.author || "Ming Tech") + '</p>' + seriesHtml(b) + '</div>' +
       '<div class="purchase" id="purchase"><p class="price detail-price' + priceClass(b) + '">' + e(price(b)) + '</p>' + buy(b,true) +
       '<a class="text-link" href="#sample">Read a free sample' + icon("arrow") + '</a>' + facts(b) + '</div></div></div></div>' +
       '<nav class="book-nav" aria-label="On this page"><div class="container">' +
@@ -151,7 +161,7 @@
       out += '<section class="section container related"><div class="section-heading"><h2>More books</h2></div><div class="related-list">' +
         related.map(function (x) {
           return '<a class="related-book" href="../' + e(x.slug) + '/">' + img(x.cover,"cover",false,"90px",true) +
-            '<span><strong>' + e(x.title) + '</strong><span>' + e(price(x)) + '</span></span></a>';
+            '<span>' + seriesHtml(x) + '<strong>' + e(x.title) + '</strong><span>' + e(price(x)) + '</span></span></a>';
         }).join("") + '</div></section>';
     }
     out += '<div class="container detail-bottom"><a class="text-link" href="../../#books">' + icon("back") + 'Back to all books</a><button type="button" class="text-link copy-link" id="copy-link" hidden>' +
