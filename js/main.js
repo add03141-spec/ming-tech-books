@@ -66,7 +66,8 @@
   // Series labels live in the renderer so existing book data stays unchanged.
   var seriesBySlug = {
     "the-first-time-homeowners-calm-maintenance-system": ["Calm Home Series", 1],
-    "the-homeowners-calm-energy-saving-system": ["Calm Home Series", 2]
+    "the-homeowners-calm-energy-saving-system": ["Calm Home Series", 2],
+    "the-everyday-calm-decluttering-system": ["Calm Home Series", 3]
   };
   function seriesHtml(b) {
     var s = b.series ? [b.series, b.seriesNumber] : seriesBySlug[b.slug];

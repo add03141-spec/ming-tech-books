@@ -188,6 +188,100 @@ window.MING_BOOKS = [
     ],
     "ogImage": "assets/books/the-homeowners-calm-energy-saving-system/og-62138e2a.jpg",
     "wordCountLabel": "16,500+ words"
+  },
+  {
+    "slug": "the-everyday-calm-decluttering-system",
+    "placeholder": false,
+    "source": "ebook-03",
+    "title": "The Everyday Calm Decluttering System",
+    "subtitle": "A Plain-English Field Guide to Clearing Clutter Room by Room—Without All-Weekend Purges, Guilt, or Losing Your Floor",
+    "author": "Ming Tech",
+    "language": "en",
+    "blurb": "Stop freezing in the doorway of a cluttered room or wrecking your weekend by dumping every closet onto the bed. This illustrated field guide gives homeowners and renters a 15-minute routine, 14 full-color diagrams and illustrations, and a printable 30-day roadmap for clearing clutter and keeping it gone.",
+    "description": [
+      "You walk into a crowded kitchen or stare at a hallway lined with unopened mail and donation bags—and your brain simply shuts down. Traditional organizing advice tells you to block off a whole Saturday, empty every cupboard onto the floor, and buy matching plastic bins. When life interrupts at 2:00 PM, you're left with a bigger mess than you started with.",
+      "The Everyday Calm Decluttering System (Calm Home Series, Book 3) replaces all-weekend purges and guilt with one forgiving routine: 15-minute passes you can stop at any second and still leave the room visibly cleaner. Written in plain English for both homeowners and renters, this richly illustrated field guide walks you room by room—from high-visibility entryways and kitchens to paper piles, sentimental keepsakes, and packed garages.",
+      "With 15,000+ words across an introduction, 11 chapters, and a closing note, the book includes 14 full-color diagrams and illustrations, 16 practical tables and checklists, and a printable 30-Day Progress Tracker.",
+      "Your $6.99 one-time purchase includes an EPUB for phones, tablets, and e-readers, plus a 56-page PDF that you can print for personal use."
+    ],
+    "price": 6.99,
+    "currency": "USD",
+    "formats": [
+      "EPUB",
+      "PDF"
+    ],
+    "wordCount": 15168,
+    "toc": [
+      "Introduction: Why \"Dump Everything on the Bed\" Makes Overwhelm Worse",
+      "Chapter 1: The Stop-Anytime 15-Minute Loop (Where to Start When You Freeze)",
+      "Chapter 2: Space Limits Before Storage Bins: Why Buying Organizers Backfires",
+      "Chapter 3: The Exit Pipeline: Getting Stuff Out of Your House for Good",
+      "Chapter 4: Visible Wins First: Entryways, Counters, and Flat Surfaces",
+      "Chapter 5: The Functional Kitchen: Counters, Cabinets, and Pantry Without Food Waste",
+      "Chapter 6: Clothes, Closets, and the Laundry Bottleneck",
+      "Chapter 7: Bathrooms, Medicine Cabinets, and Linen Closets",
+      "Chapter 8: Paper Piles, Mail, and the 3-Folder Filing System",
+      "Chapter 9: Sentimental Items, Gifts, and \"Just-in-Case\" Clutter",
+      "Chapter 10: Garages, Basements, Lofts, Shared Homes, and When to Call Help",
+      "Chapter 11: Keeping It Clear: The 10-Minute Daily Reset and Seasonal Sweep",
+      "Closing Note"
+    ],
+    "learn": [
+      "Break clutter paralysis fast with the 4-pass Stop-Anytime Loop and the First-Reach Rule.",
+      "Let shelves set your limits using the 80% Breathing-Room Rule—before wasting money on storage bins.",
+      "Get donations out the door for good with the 4-Channel Exit Tree and 72-Hour Trunk Rule.",
+      "Handle hard zones peacefully—including unwanted gifts, unused hobby gear, paper backlogs, and shared homes."
+    ],
+    "sample": {
+      "title": "Chapter 1: One 15-Minute Pass on an Overwhelmed Living Room",
+      "paragraphs": [
+        "To see how fast the Stop-Anytime Loop works in real life, picture an illustrative Tuesday evening in a living room that has not been touched in two weeks: two shipping boxes by the sofa, four coffee mugs on the end tables, a stack of unread flyers, three stray throw blankets, a dead TV remote, two unmatched socks, an old phone charger, and a mystery screwdriver.",
+        "Minutes 0–3 (Obvious Trash): Flatten the two shipping boxes and toss them beside the recycling bin; sweep the flyers, three candy wrappers, and a broken hair clip straight into the black bag. Notice 30% of the visual mess vanished before you made a single emotional decision.",
+        "Minutes 3–6 (Easy Returns): Carry all four mugs straight to the kitchen sink, drop the two socks into the bedroom hamper, and fold two blankets into the sofa basket. Come right back without washing dishes or tidying the bedroom.",
+        "Minutes 6–10 (Obvious Exits): Spot a scratchy fleece throw nobody likes and three paperback thrillers you finished last summer. Drop all four straight into your opaque donation box.",
+        "Minutes 10–15 (First-Reach Stragglers): Pick up the screwdriver (\"First place I'd look? The kitchen utility drawer\" → walk it there now). Pick up the frayed micro-USB charger (\"Do we even own a device using this plug? No\" → e-waste bin). Test the remote with fresh batteries; if dead, e-waste bin.",
+        "At minute 15, the timer chimes. The sofa is clear, the floor is walkable, and if you stop right there to make dinner, you have zero piles left behind."
+      ]
+    },
+    "buy": {
+      "gumroad": "https://addictor68.gumroad.com/l/tdiaok",
+      "payhip": "https://payhip.com/b/2g9en",
+      "books2read": "",
+      "googlePlay": ""
+    },
+    "license": "Personal reading license. You may read the ebook on your own devices and print pages for your personal use. Please do not resell, share, or redistribute the ebook files.",
+    "cover": {
+      "src": "assets/books/the-everyday-calm-decluttering-system/cover-543ec0f6.webp",
+      "width": 1000,
+      "height": 1600,
+      "small": "assets/books/the-everyday-calm-decluttering-system/cover-480-543ec0f6.webp",
+      "alt": "Cover of The Everyday Calm Decluttering System: A Plain-English Field Guide to Clearing Clutter Room by Room—Without All-Weekend Purges, Guilt, or Losing Your Floor"
+    },
+    "images": [
+      {
+        "src": "assets/books/the-everyday-calm-decluttering-system/sample-1-35369a60.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Chapter 1: The Stop-Anytime 15-Minute Loop and First-Reach Rule — four short passes for clearing one area without emptying the whole room.",
+        "caption": "Chapter 1: The Stop-Anytime 15-Minute Loop and First-Reach Rule — four short passes for clearing one area without emptying the whole room."
+      },
+      {
+        "src": "assets/books/the-everyday-calm-decluttering-system/sample-2-32d942e0.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Chapter 2: The Shelf-Limit Principle and 80 Percent Breathing-Room Rule — using existing space to set limits before buying storage bins.",
+        "caption": "Chapter 2: The Shelf-Limit Principle and 80 Percent Breathing-Room Rule — using existing space to set limits before buying storage bins."
+      },
+      {
+        "src": "assets/books/the-everyday-calm-decluttering-system/sample-3-cda07f3a.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Chapter 3: 4-Channel Exit Tree — deciding whether to throw away, recycle, give away, or sell an item.",
+        "caption": "Chapter 3: 4-Channel Exit Tree — deciding whether to throw away, recycle, give away, or sell an item."
+      }
+    ],
+    "ogImage": "assets/books/the-everyday-calm-decluttering-system/og-4cb06603.jpg",
+    "wordCountLabel": "15,000+ words"
   }
 ];
 // END BOOK DATA
